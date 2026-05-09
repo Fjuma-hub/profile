@@ -1,0 +1,18 @@
+#profile{
+    border: 1px solid black;
+    justify-content: center;
+    width: 60%;
+    margin: auto;
+    padding: 2%;
+}
+h1{
+    background-color: navy;
+    text-align:center ;
+    color: white;
+}
+button{
+    background-color: orange;
+    color: white;
+    padding: 1%;
+    border-radius: 10%;
+}
